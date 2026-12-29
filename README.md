@@ -21,7 +21,6 @@ YouTube、Netflix、Disney+、Spotify、Telegram、TikTok、Facebook、GitHub、
 | `FlClash瓜子深度定制分流V1.9.js` | FlClash / Mihomo 系，脚本导入后重新应用配置 |
 | `Shadowrocket瓜子深度定制分流V1.9.conf` | iOS 小火箭，导入后启用配置，模式选「配置」 |
 
-规则全部写死在文件里，不引用远程规则集，导入就能用，不用自己再改。
 
 ## 说明
 
