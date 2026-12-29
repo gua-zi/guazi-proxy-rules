@@ -18,8 +18,8 @@ YouTube、Netflix、Disney+、Spotify、Telegram、TikTok、Facebook、GitHub、
 
 | 文件 | 适用客户端 |
 | --- | --- |
-| `FlClash瓜子深度定制分流V1.9.js` | FlClash / Mihomo 系，脚本导入后重新应用配置 |
-| `Shadowrocket瓜子深度定制分流V1.9.conf` | iOS 小火箭，导入后启用配置，模式选「配置」 |
+| `FlClash.js` | FlClash / Mihomo 系，脚本导入后重新应用配置 |
+| `Shadowrocket.conf` | iOS 小火箭，导入后启用配置，模式选「配置」 |
 
 
 ## 说明
@@ -36,7 +36,7 @@ X：[@Guazi6668](https://x.com/Guazi6668)
 
 ### FlClash
 
-1. 下载 `FlClash瓜子深度定制分流V1.9.js`
+1. 下载 `FlClash.js`
 2. 打开 FlClash，进「配置」→「脚本」，新建脚本，把文件内容粘贴进去保存
 3. 回到配置页，点当前订阅的「编辑」或长按，选择刚建的脚本并应用
 4. 模式选「规则」，开启系统代理（电脑端虚拟网卡不用开）
@@ -44,7 +44,7 @@ X：[@Guazi6668](https://x.com/Guazi6668)
 
 ### 小火箭（Shadowrocket）
 
-1. 下载 `Shadowrocket瓜子深度定制分流V1.9.conf`，用小火箭打开导入，或在「配置」页点右上角 + 号粘贴文件链接导入
+1. 下载 `Shadowrocket.conf`，用小火箭打开导入，或在「配置」页点右上角 + 号粘贴文件链接导入
 2. 选中这份配置，点「使用配置」
 3. 首页模式选「配置」，打开连接开关
 4. 订阅里要有香港、新加坡、美国节点
