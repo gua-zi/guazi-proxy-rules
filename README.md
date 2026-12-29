@@ -30,3 +30,5 @@ YouTube、Netflix、Disney+、Spotify、Telegram、TikTok、Facebook、GitHub、
 - 实时语音目前可能只对部分地区开放，走新加坡打不开语音的话，把 Muse 组切到美国试试
 
 作者：gua-zi（瓜子）
+
+X：[@Guazi6668](https://x.com/Guazi6668)
