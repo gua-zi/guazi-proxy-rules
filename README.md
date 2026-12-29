@@ -1,4 +1,4 @@
-# 瓜子版分流规则
+# 瓜子定制分流规则
 
 Muse 封号这事，很多人第一反应是账号问题，其实出口 IP 乱跳才是大头，今天美国明天香港，系统不盯你盯谁。
 
@@ -18,8 +18,8 @@ YouTube、Netflix、Disney+、Spotify、Telegram、TikTok、Facebook、GitHub、
 
 | 文件 | 适用客户端 |
 | --- | --- |
-| `FlClash-瓜子版-V1.9-分享版.js` | FlClash / Mihomo 系，脚本导入后重新应用配置 |
-| `Shadowrocket-瓜子版-V1.9-分享版.conf` | iOS 小火箭，导入后启用配置，模式选「配置」 |
+| `FlClash瓜子深度定制分流V1.9.js` | FlClash / Mihomo 系，脚本导入后重新应用配置 |
+| `Shadowrocket瓜子深度定制分流V1.9.conf` | iOS 小火箭，导入后启用配置，模式选「配置」 |
 
 规则全部写死在文件里，不引用远程规则集，导入就能用，不用自己再改。
 
