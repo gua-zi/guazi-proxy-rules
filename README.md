@@ -34,6 +34,11 @@ X：[@Guazi6668](https://x.com/Guazi6668)
 
 ## 使用方法
 
+长期链接（直接复制，更新不换链接）：
+
+- FlClash：https://raw.githubusercontent.com/gua-zi/guazi-proxy-rules/main/FlClash.js
+- 小火箭：https://raw.githubusercontent.com/gua-zi/guazi-proxy-rules/main/Shadowrocket.conf
+
 ### FlClash
 
 1. 下载 `FlClash.js`
